@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "prostreet",
+  "title": "Need for Speed ProStreet",
+  "disc": "Need for Speed: ProStreet (USA)",
+  "prefix": "PROSTREET",
+  "bundle_id": "io.github.sanyokkua.nfsprostreet",
+  "category": "public.app-category.racing-games",
+  "ready": true,
+  "not_ready_message": "",
+  "xex": {
+    "title_id": "0x45410822",
+    "sha256": "4f8b623a2a1ed06555b57da4e70411574ac962bce4b81bb100629ecc518275c2",
+    "edition": "USA",
+    "other_editions": {}
+  },
+  "frameworks": ["libSDL3.0.dylib", "libxma.dylib"],
+  "copy": ["default.xex", "Movies", "NFS"],
+  "data_files": ["*.vp6", "ZDIR.BIN", "*TRACKS.BIN", "*SOUND.BIN", "*NIS.BIN", "*CARS.BIN", "00GLOBAL.BIN"],
+  "space_needed_mb": 7000
+}

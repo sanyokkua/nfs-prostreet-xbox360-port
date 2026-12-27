@@ -1,0 +1,26 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Need for Speed: ProStreet",
+  "system": "Xbox 360",
+  "type": "recomp",
+  "original": {
+    "region": "USA",
+    "serial": "45410822",
+    "sha1": "2c5dd785207d15703bfbfa86a077ab92e2a38e4e"
+  },
+  "project": "Need for Speed ProStreet for Mac",
+  "status": "playable",
+  "targets": [
+    "macOS"
+  ],
+  "toolchain": "XenonRecomp",
+  "approach": "Static recompilation of the Xbox 360 PowerPC code to C++, with an own runtime, drawn with Metal",
+  "started": "2026-12-24",
+  "maintainers": [
+    {
+      "name": "sanyokkua",
+      "link": "https://github.com/sanyokkua"
+    }
+  ],
+  "notes": "macOS on Apple Silicon, USA disc (title id 45410822) only. Races, the start of the career, saves and split screen work, online play does not; the career is not played to the end."
+}
